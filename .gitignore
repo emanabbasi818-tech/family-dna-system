@@ -1,0 +1,5 @@
+*.exe
+*.out
+*.o
+family.txt
+.DS_Store
